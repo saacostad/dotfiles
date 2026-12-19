@@ -1,0 +1,202 @@
+# Warm theme for Yazi, matching nvim (catppuccin overrides) and kitty
+# style: hard
+
+[app]
+overall = { bg = "#120d0b" }
+
+[mgr]
+cwd             = { fg = "#cc6a2e" }
+hovered         = { fg = "#120d0b", bg = "#cc6a2e", bold = true }
+preview_hovered = { underline = true }
+
+# Find
+find_keyword  = { fg = "#ece3c4", bg = "#cc6a2e", bold = true }
+find_position = { fg = "#d19b3f", bg = "reset", italic = true }
+
+# Symlink
+symlink_target = { fg = "#9a9078", italic = true }
+
+# Marker
+marker_copied   = { fg = "#77a06f", bg = "#77a06f" }
+marker_cut      = { fg = "#e0654a", bg = "#e0654a" }
+marker_marked   = { fg = "#d19b3f", bg = "#d19b3f" }
+marker_selected = { fg = "#cc6a2e", bg = "#cc6a2e" }
+marker_symbol   = "│"
+
+# Count
+count_copied   = { fg = "#120d0b", bg = "#77a06f" }
+count_cut      = { fg = "#120d0b", bg = "#e0654a" }
+count_selected = { fg = "#120d0b", bg = "#cc6a2e" }
+
+# Border
+border_symbol = "╎"
+border_style  = { fg = "#3d3835" }
+
+[indicator]
+current = { fg = "#120d0b", bg = "#cc6a2e", bold = true }
+parent  = { fg = "#120d0b", bg = "#cc6a2e", bold = true }
+preview = { fg = "#120d0b", bg = "#cc6a2e", underline = true }
+padding = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#120d0b", bg = "#cc6a2e", bold = true }
+normal_alt  = { fg = "#cc6a2e", bg = "#3d3835" }
+
+select_main = { fg = "#120d0b", bg = "#e0654a", bold = true }
+select_alt  = { fg = "#e0654a", bg = "#3d3835" }
+
+unset_main  = { fg = "#120d0b", bg = "#d19b3f", bold = true }
+unset_alt   = { fg = "#d19b3f", bg = "#3d3835" }
+
+[tabs]
+active    = { fg = "#120d0b", bg = "#cc6a2e" }
+inactive  = { fg = "#9a9078", bg = "#1d1714" }
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+[status]
+overall   = {}
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+progress_label  = { fg = "#ece3c4", bold = true }
+progress_normal = { fg = "#cc6a2e", bg = "#3d3835" }
+progress_error  = { fg = "#e0654a", bg = "#3d3835" }
+
+perm_type  = { fg = "#cc6a2e" }
+perm_read  = { fg = "#d19b3f" }
+perm_write = { fg = "#e0654a" }
+perm_exec  = { fg = "#77a06f" }
+perm_sep   = { fg = "#574d48" }
+
+[confirm]
+border     = { fg = "#cc6a2e" }
+title      = { fg = "#cc6a2e" }
+body       = {}
+list       = {}
+btn_yes    = { fg = "#120d0b", bg = "#cc6a2e", bold = true }
+btn_no     = {}
+btn_labels = [ "  [Y]es  ", "  (N)o  " ]
+
+[spot]
+border   = { fg = "#cc6a2e" }
+title    = { fg = "#cc6a2e" }
+tbl_col  = { fg = "#d19b3f" }
+tbl_cell = { fg = "#120d0b", bg = "#cc6a2e", bold = true }
+
+[pick]
+border   = { fg = "#cc6a2e" }
+active   = { fg = "#120d0b", bg = "#cc6a2e", bold = true }
+inactive = { fg = "#9a9078" }
+
+[input]
+border   = { fg = "#cc6a2e" }
+title    = { fg = "#cc6a2e" }
+value    = {}
+selected = { fg = "#120d0b", bg = "#cc6a2e" }
+
+[cmp]
+border      = { fg = "#cc6a2e" }
+active      = { fg = "#120d0b", bg = "#cc6a2e" }
+inactive    = {}
+icon_file    = "  "
+icon_folder  = "  "
+icon_command = "  "
+
+[tasks]
+border  = { fg = "#cc6a2e" }
+title   = { fg = "#cc6a2e" }
+hovered = { fg = "#120d0b", bg = "#cc6a2e", bold = true }
+
+[which]
+cols            = 3
+mask            = { bg = "#1d1714" }
+cand            = { fg = "#d19b3f" }
+rest            = { fg = "#574d48" }
+desc            = { fg = "#cc6a2e" }
+separator       = "  "
+separator_style = { fg = "#574d48" }
+
+[help]
+on      = { fg = "#d19b3f" }
+run     = { fg = "#cc6a2e" }
+desc    = {}
+hovered = { fg = "#120d0b", bg = "#cc6a2e", bold = true }
+footer  = { fg = "#120d0b", bg = "#9a9078" }
+
+[notify]
+title_info  = { fg = "#77a06f" }
+title_warn  = { fg = "#d19b3f" }
+title_error = { fg = "#e0654a" }
+icon_info  = ""
+icon_warn  = ""
+icon_error = ""
+
+[filetype]
+rules = [
+  # Directories
+  { url = "*/", fg = "#cc6a2e" },
+
+  # Media
+  { mime = "image/*",          fg = "#d19b3f" },
+  { mime = "video/*",          fg = "#cc6a2e" },
+  { mime = "audio/*",          fg = "#d19b3f" },
+
+  # Archives
+  { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio}", fg = "#cc6a2e" },
+
+  # Documents
+  { mime = "application/{pdf,doc,rtf}", fg = "#d19b3f" },
+
+  # Code / Text
+  { mime = "text/*",               fg = "#d19b3f" },
+  { mime = "application/json",     fg = "#d19b3f" },
+  { mime = "application/javascript", fg = "#cc6a2e" },
+  { mime = "application/xml",      fg = "#d19b3f" },
+
+  # Special states
+  { url = "*", is = "exec",   fg = "#77a06f" },
+  { url = "*", is = "orphan", bg = "#e0654a" },
+
+  # Fallback
+  { url = "*", fg = "#d19b3f" },
+]
+
+[icon]
+prepend_conds = [
+  { if = "orphan", text = "", fg = "#e0654a" },
+  { if = "link",   text = "", fg = "#9a9078" },
+  { if = "block",  text = "", fg = "#d19b3f" },
+  { if = "char",   text = "", fg = "#d19b3f" },
+  { if = "fifo",   text = "", fg = "#d19b3f" },
+  { if = "sock",   text = "", fg = "#d19b3f" },
+  { if = "sticky", text = "", fg = "#d19b3f" },
+  { if = "dummy",  text = "", fg = "#e0654a" },
+  { if = "dir",    text = "", fg = "#cc6a2e" },
+  { if = "exec",   text = "", fg = "#77a06f" },
+  { if = "!dir",   text = "", fg = "#d19b3f" },
+]
+
+prepend_exts = [
+  { name = "js",   text = "", fg = "#cc6a2e" },
+  { name = "ts",   text = "", fg = "#cc6a2e" },
+  { name = "jsx",  text = "", fg = "#cc6a2e" },
+  { name = "tsx",  text = "", fg = "#cc6a2e" },
+  { name = "json", text = "", fg = "#d19b3f" },
+  { name = "toml", text = "", fg = "#d19b3f" },
+  { name = "yml",  text = "", fg = "#d19b3f" },
+  { name = "yaml", text = "", fg = "#d19b3f" },
+  { name = "md",   text = "", fg = "#9a9078" },
+  { name = "sh",   text = "", fg = "#77a06f" },
+  { name = "py",   text = "", fg = "#d19b3f" },
+  { name = "rs",   text = "", fg = "#d19b3f" },
+  { name = "go",   text = "", fg = "#d19b3f" },
+  { name = "lua",  text = "", fg = "#d19b3f" },
+  { name = "zip",  text = "", fg = "#cc6a2e" },
+  { name = "pdf",  text = "", fg = "#d19b3f" },
+  { name = "png",  text = "", fg = "#d19b3f" },
+  { name = "jpg",  text = "", fg = "#d19b3f" },
+  { name = "jpeg", text = "", fg = "#d19b3f" },
+  { name = "svg",  text = "󰜡", fg = "#d19b3f" },
+  { name = "mp4",  text = "", fg = "#cc6a2e" },
+]

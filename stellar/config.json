@@ -1,0 +1,19 @@
+{
+  "current_theme": "santiago/rose-pine-moon@1.0",
+  "current_path": "/Users/santiago/.config/stellar/santiago/rose-pine-moon/1.0.toml",
+  "previous_theme": "presets/rose-pine-moon@1.0",
+  "previous_path": "/Users/santiago/.config/stellar/presets/rose-pine-moon/1.0.toml",
+  "downloaded_themes": [
+    "a3chron/ctp-red",
+    "presets/rose-pine-moon"
+  ],
+  "authored_themes": [
+    "santiago/ctp-red",
+    "santiago/rose-pine-moon"
+  ],
+  "applied_hash": "fb6e8054352f82d528c103abe4fcd4623188a41288266179f6daffdac762aaee",
+  "install_id": "1d042eaf-f345-424f-abdd-8a9e4ac7f539",
+  "install_kind": "install",
+  "reported_version": "1.8.0",
+  "reported_at": "2026-12-08T19:10:26Z"
+}
